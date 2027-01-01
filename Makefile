@@ -74,7 +74,7 @@ clean:
 
 # Build Docker image (local dev, multi-stage)
 docker-build:
-	docker build -t cf-tunnel-sync:test .
+	docker build -t cf-tunnel-sync:test -f Dockerfile.local .
 
 # GoReleaser snapshot build (local dry-run)
 goreleaser-snapshot:
